@@ -1,10 +1,6 @@
 # demo-wordpress-site
 Sample IAC implementation using CloudFormation  to deploy WordPress site on AWS
 
-* I have used the https://www.draw.io/ online resource for desiging the architecture diagrams. 
-
-## Part 1 - Transformation and Migration to the Public Cloud
-
 * I have used below mentioned AWS services for transforming and migrating to public cloud
 
   * EC2 as a compute resource and host the wordpress site.
